@@ -5,7 +5,7 @@ Cut, join and shrink video. Keep the original quality or convert it, all in one 
 Get the newest version from [Releases](https://github.com/devliquid/whittlecut-releases/releases/latest):
 
 - **Windows:** `Whittlecut-<version>-Setup.exe`, for Windows 10 or 11, 64-bit
-- **Mac with an Intel chip:** `Whittlecut-<version>-mac-intel.dmg`, for macOS 10.15 or newer
+- **Mac with an Intel chip:** not ready yet, it follows
 - **Mac with an Apple chip (M1 or newer):** `Whittlecut-<version>-mac-apple.dmg`, for macOS 11 or newer
 - **Linux:** `Whittlecut-x86_64.AppImage`, for 64-bit Linux such as Linux Mint 22 or Ubuntu 24.04. Make it runnable (`chmod +x`), then open it.
 
